@@ -1,0 +1,1 @@
+{"features": ["Year", "Month", "Category", "Sub_Category", "Avg_Discount", "Orders", "Prev_Quantity"], "category_encoder_classes": ["Furniture", "Office Supplies", "Technology"]}
